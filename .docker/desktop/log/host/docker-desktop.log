@@ -1,0 +1,3 @@
+-------------------------------------------------------------------------------->8
+[2025-11-17T03:28:11.129437568Z][docker-desktop.ipc] 88dcc191-docker-desktop-cli -> <HOME>/.docker/desktop/backend.sock BackendAPI
+[2025-11-17T03:28:11.129868365Z][docker-desktop.ipc] 80c6d525-docker-desktop-cli -> <HOME>/.docker/desktop/docker-api-proxy-control.sock proxyControl
